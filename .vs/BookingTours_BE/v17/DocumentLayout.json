@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fushi\\source\\repos\\BookingTours_BE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{929F6582-A585-4C4F-8384-0FE393FEA06E}|BookingTours_BE\\BookingTours_BE.csproj|c:\\users\\fushi\\source\\repos\\bookingtours_be\\bookingtours_be\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{929F6582-A585-4C4F-8384-0FE393FEA06E}|BookingTours_BE\\BookingTours_BE.csproj|solutionrelative:bookingtours_be\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{929F6582-A585-4C4F-8384-0FE393FEA06E}|BookingTours_BE\\BookingTours_BE.csproj|c:\\users\\fushi\\source\\repos\\bookingtours_be\\bookingtours_be\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{929F6582-A585-4C4F-8384-0FE393FEA06E}|BookingTours_BE\\BookingTours_BE.csproj|solutionrelative:bookingtours_be\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fushi\\source\\repos\\BookingTours_BE\\BookingTours_BE\\Program.cs",
+              "RelativeDocumentMoniker": "BookingTours_BE\\Program.cs",
+              "ToolTip": "C:\\Users\\fushi\\source\\repos\\BookingTours_BE\\BookingTours_BE\\Program.cs",
+              "RelativeToolTip": "BookingTours_BE\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T00:56:26.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\fushi\\source\\repos\\BookingTours_BE\\BookingTours_BE\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BookingTours_BE\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\fushi\\source\\repos\\BookingTours_BE\\BookingTours_BE\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "BookingTours_BE\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T00:56:15.949Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

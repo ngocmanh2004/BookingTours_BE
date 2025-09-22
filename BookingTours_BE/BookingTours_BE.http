@@ -1,0 +1,6 @@
+@BookingTours_BE_HostAddress = http://localhost:5207
+
+GET {{BookingTours_BE_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
